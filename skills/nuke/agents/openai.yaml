@@ -1,0 +1,5 @@
+interface:
+  display_name: "Nuke"
+  short_description: "Remove a target and its associated remnants"
+policy:
+  allow_implicit_invocation: true

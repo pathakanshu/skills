@@ -1,0 +1,5 @@
+interface:
+  display_name: "Socratic Tutor"
+  short_description: "Teach and assess mastery through Socratic tutoring"
+policy:
+  allow_implicit_invocation: true

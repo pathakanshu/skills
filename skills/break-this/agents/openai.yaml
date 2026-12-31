@@ -1,0 +1,5 @@
+interface:
+  display_name: "Break This"
+  short_description: "Stress-test code, designs, plans, and assumptions"
+policy:
+  allow_implicit_invocation: true
